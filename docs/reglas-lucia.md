@@ -147,3 +147,7 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 - Claude no puede escuchar los audios: antes de montar, pedir a Lucía que confirme el acento o usar una voz nativa peninsular.
 
 - 28 nov: Mark Dou con el modelo Eleven v4 salía latino incluso con el idioma forzado a Español (España). No volver a gastar créditos probando voces sin que Lucía lo pida. Voz: Roger.
+
+## Antes de gastar créditos (28 nov)
+- ANTES de proponer un reel, revisar el Instagram @moncu_es (perfil → leer los captions de todos los posts) para no repetir tema. Ya hechos (28 nov): Black Friday tienda, 5K en 25 min, cuánto te gastas corriendo, zapas de carbono, empezar demasiado fuerte / km 3, «¿sales o mañana?», correr es gratis, motivación dura 3 días, rodilla km 8, corre más lento, pisar de talón, ¿fallaste ayer?, estirar antes, recuperar tras carrera, día de lluvia, productos gratis, frío 4°, zapas 820 km, correr de noche.
+- Proponer a Lucía la idea (hook + 3 claves + CTA) y ESPERAR su OK antes de generar la voz en ElevenLabs.
