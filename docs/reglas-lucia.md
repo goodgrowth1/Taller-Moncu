@@ -12,6 +12,8 @@
 - Variar el plano: zoom, congelado, plano corto. No siempre corriendo de lado.
 
 ## Guiones (voz ElevenLabs, Roger – Calm, Clear and Neutral)
+
+- Hooks: elegir siempre de docs/hooks.md (banco de 100 hooks de Lucía) y apuntar el usado.
 - Hook potente en los 3 primeros segundos; el runner tiene que sentirse identificado y llevarse valor.
 - Moncu solo entra como último punto de la lista (ver plantilla). Siempre habla como Moncu ("En Moncu nos dimos cuenta…"), nunca "hay apps como Moncu".
 - Variar estructura (no siempre "3 consejos: 1, 2, 3") y tono. No empezar con "tranquilo". No abusar de "compi".
