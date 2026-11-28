@@ -11,7 +11,7 @@
 - No dibujar cuerpos ni poses nuevas a mano: queda "cutre". Usar los fotogramas oficiales (`assets/mono/m00-m46.png`, ciclo `floor(t*24)%47`) y las poses de `assets/poses/`. Retoques pequeños sobre fotogramas oficiales (cara de preocupación, bocadillo de pensamiento) sí.
 - Variar el plano: zoom, congelado, plano corto. No siempre corriendo de lado.
 
-## Guiones (voz ElevenLabs, Mark Dou – Global Modern Narrator)
+## Guiones (voz ElevenLabs, Roger – Calm, Clear and Neutral)
 - Hook potente en los 3 primeros segundos; el runner tiene que sentirse identificado y llevarse valor.
 - Moncu solo entra como último punto de la lista (ver plantilla). Siempre habla como Moncu ("En Moncu nos dimos cuenta…"), nunca "hay apps como Moncu".
 - Variar estructura (no siempre "3 consejos: 1, 2, 3") y tono. No empezar con "tranquilo". No abusar de "compi".
@@ -83,7 +83,7 @@ Esta plantilla prevalece sobre "pilares 1, 2 y 4 no venden": ahora todos los ree
 - Voz: generarla por la API de ElevenLabs (necesita `api.elevenlabs.io` permitido y la API key). Desde el Chrome de Lucía se puede generar, pero el mp3 se queda en su ordenador: no sirve para la tarea nocturna.
 
 ## Voz (Lucía, 23 nov 2026)
-- **Voz por defecto: Mark Dou – Global Modern Narrator** (Lucía, 24 nov: le gusta, no quiere voz de señor mayor; nada de Martin Osborne). Tiene que sonar de España: solo salió latina en el vídeo «Baja de 25». Antes de montar, escuchar el audio; si suena latino, regenerar (mismo modelo y ajustes que los audios buenos de Mark Dou, idioma español de España si la interfaz lo permite).
+- **Voz por defecto desde el 28 nov: Roger – Calm, Clear and Neutral** (la eligió Lucía porque Mark Dou salía latino con Eleven v4). Antes (histórico): Mark Dou – Global Modern Narrator (Lucía, 24 nov: le gusta, no quiere voz de señor mayor; nada de Martin Osborne). Tiene que sonar de España: solo salió latina en el vídeo «Baja de 25». Antes de montar, escuchar el audio; si suena latino, regenerar (mismo modelo y ajustes que los audios buenos de Mark Dou, idioma español de España si la interfaz lo permite).
 - **Reels cortos: 15-20 s.** Guion de ~40-50 palabras. 3-4 puntos muy breves, sin relleno.
 - Nunca el punto medio "·" entre palabras en textos, copies ni piezas: parece escrito por IA.
 
@@ -143,3 +143,5 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 - Mark Dou es una voz americana multilingüe: según la generación puede salir con acento latino. Lucía lo ha detectado otra vez (reel «¿Siempre llegas el último?»). El acento tiene que ser SIEMPRE castellano de España.
 - Propuesta pendiente de que Lucía elija: pasar a una voz nativa de España y joven (p. ej. «Marc - Calm & Youthful», Spanish Peninsular, en la biblioteca de ElevenLabs).
 - Claude no puede escuchar los audios: antes de montar, pedir a Lucía que confirme el acento o usar una voz nativa peninsular.
+
+- 28 nov: Mark Dou con el modelo Eleven v4 salía latino incluso con el idioma forzado a Español (España). No volver a gastar créditos probando voces sin que Lucía lo pida. Voz: Roger.
