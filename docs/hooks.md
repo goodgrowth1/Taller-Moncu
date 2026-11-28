@@ -135,4 +135,4 @@ Para agencias y equipos de marketing
 99. Esta IA me ahorra horas escribiendo captions.
 100. Cómo planificamos un mes de Reels en un calendario.
 ## Usados
-- 28 nov, reel carrera: «3 cosas que desearía haber sabido antes de ___» (educativo)
+- 28 nov, reel «mañana salgo»: «Si alguna vez has dicho "lo ___ mañana", esto es para ti» (identificable)
