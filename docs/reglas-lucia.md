@@ -151,3 +151,10 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 ## Antes de gastar créditos (28 nov)
 - ANTES de proponer un reel, revisar el Instagram @moncu_es (perfil → leer los captions de todos los posts) para no repetir tema. Ya hechos (28 nov): Black Friday tienda, 5K en 25 min, cuánto te gastas corriendo, zapas de carbono, empezar demasiado fuerte / km 3, «¿sales o mañana?», correr es gratis, motivación dura 3 días, rodilla km 8, corre más lento, pisar de talón, ¿fallaste ayer?, estirar antes, recuperar tras carrera, día de lluvia, productos gratis, frío 4°, zapas 820 km, correr de noche.
 - Proponer a Lucía la idea (hook + 3 claves + CTA) y ESPERAR su OK antes de generar la voz en ElevenLabs.
+
+## Variedad en el perfil (29 nov)
+- No copiar-pegar: misma lógica (hook, pocos segundos, claro) pero cambiar en cada reel la escena, la colocación de los elementos, el tipo de contador y la portada. Que el grid no parezca un copia-pega.
+- Fondos rotando: blanco (el blanquito ya usado), negro, morado oscuro y morado. Nunca el mismo morado siempre.
+- Amarillo/lima solo como detalle: nunca fondo ni elemento grande.
+- Ideas que Lucía quiere grabar ella (vídeos humanos): «Dime que eres runner sin decirme que eres runner». No hacerlos en IA.
+- «Entiende tus zonas» tiene potencial de serie: proponer más de uno.
