@@ -178,3 +178,26 @@ Dos: una gorra para correr.
 Tres: geles para su próxima carrera.
 [excited] Y cuatro: Moncu. No cuesta nada y sus kilómetros le devuelven premios.
 Mándaselo a tu amigo invisible.
+
+## Tanda del 29 nov 2026 (reels ~20 s, voz Roger)
+
+### DOM 13 DIC · 3 entrenos cortos para no parar en Navidad
+mp3: `3 entrenos cortos para no parar en Navidad.mp3`
+
+[confident] No necesitas más tiempo en Navidad. Necesitas 3 entrenos cortos. Y un truco.
+Uno: 20 minutos suaves antes de la comida familiar.
+Dos: 8 cuestas de 30 segundos. Bajas andando.
+Tres: 25 minutos con 5 cambios de ritmo de un minuto.
+[excited] Y el truco: en Moncu esos minutos también son Moncus.
+Guárdalo para el 24.
+
+### DOM 13 DIC · Qué comer antes de correr por la mañana
+mp3: `Qué comer antes de correr por la mañana.mp3`
+(Ojo: confirma que hay barritas en la sección Nutrición de la tienda antes de grabar.)
+
+[mischievously] ¿Sales a correr a las 7? 4 claves para desayunar.
+Una: si sales en menos de 30 minutos, un plátano.
+Dos: si tienes una hora, tostada con miel.
+Tres: café sí, pero antes un vaso de agua.
+[excited] Y la cuatro: tu barrita para después, con descuento en la tienda de Moncu.
+¿Tú qué desayunas antes de salir?

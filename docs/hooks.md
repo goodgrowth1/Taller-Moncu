@@ -136,3 +136,5 @@ Para agencias y equipos de marketing
 100. Cómo planificamos un mes de Reels en un calendario.
 ## Usados
 - 28 nov, reel «mañana salgo»: «Si alguna vez has dicho "lo ___ mañana", esto es para ti» (identificable)
+- 29 nov, guion «3 entrenos cortos para no parar en Navidad»: «No necesitas más tiempo: necesitas este truco» (problema-solución)
+- 29 nov, guion «Qué comer antes de correr por la mañana»: «Lo que como antes de cada entrenamiento (sin suplementos)» (fitness)
