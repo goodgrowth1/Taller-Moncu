@@ -53,6 +53,12 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Sales a tope 27 nov 20:30 y Fuerza 28 nov 13:30 (fechas pasadas, no se publicaron), Lado 29 nov 20:30.
 - Cola TikTok: 28 nov 20:00 Periostitis, 29 nov 13:30 Km zapatillas y 18:00 Baja de 25, 30 nov 18:00 Gemelos. Huecos libres: 30 nov 13:30 y 20:30, y desde el 1 dic.
 
+## Revisión 29 nov 2026 (mañana)
+- Programado: «¿Siempre llegas el último?» (IG 28 nov 22:06, «Correr no va de ser el más rápido», 1424 views) para el 30 nov 13:30. Copia `tt_siempre_llegas_el_ultimo.mp4` (ID `13BBvJfsdQFYRtE05P3rgXi43ryK2duRk`), original `moncu_siempre_llegas_el_ultimo.mp4`. Final comprobado: cara del mono y «ENVÍASELO al que siempre llega el último», sin la palabra MONCU.
+- 28 nov 20:00 Periostitis: publicado en TikTok.
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30 y Fuerza 28 nov 13:30 (fechas pasadas, no se publicaron), Lado 29 nov 20:30.
+- Cola TikTok: 29 nov 13:30 Km zapatillas y 18:00 Baja de 25, 30 nov 13:30 Siempre el último y 18:00 Gemelos. Huecos libres: 30 nov 20:30, y desde el 1 dic.
+
 ## Pendientes
 - Black Friday «¿Cuántos Moncus necesitas…? Cero» (IG 24 nov, 733 views, y 25 nov, 430 views; vídeos en el Drive: `Reel 1 · Tragaperras Black Friday.mp4` ID `1yKphVCtXwV7u_T3i1kK9QwMz3EQKqz-v` y `Reel 2 · Ticket Black Friday.mp4` ID `1-9ZNckrGk12Xgl9oxg4AFWERbW0dwHu0`). Campaña con fecha (hasta el 29 nov) y los huecos de 13:30 y 20:30 están llenos hasta el 30. No programado: preguntar a Lucía si los quiere en TikTok (en otro horario antes del 29 o en lugar de algún borrador).
 - «Comenta garmin y participa!» (IG 24 nov, 173 views): sorteo, preguntar a Lucía.
