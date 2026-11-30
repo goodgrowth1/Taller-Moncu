@@ -163,3 +163,6 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 - Las piezas terminadas se suben al Planificador de Pacer Studio (pacer-studio.vercel.app, Supabase `content_items`, cuenta moncu_es = 17841404017220786) con copy, hashtags (columna aparte), hora y archivos (vídeo MP4, fotos en JPEG; carrusel 2-10). Archivos: se suben desde la propia app (input de archivos de la pieza).
 - NUNCA marcar «Publicar automáticamente» ni programar: `publicar_auto=false`, `estado_pub=null`. Programa Lucía.
 - Ritmo: 2 publicaciones al día + stories todos los días.
+
+## Audio: NUNCA cortar palabras (30 nov, error repetido dos veces)
+- No recortar la voz por tramos detectados (se comía finales de palabra). Usar `tools/proc2.py`: solo acorta silencios largos (>0,22 s, umbral muy bajo) y comprueba que la energía de la voz se conserva al 100 %. Si la comprobación no da ~1,00, no se sube.
