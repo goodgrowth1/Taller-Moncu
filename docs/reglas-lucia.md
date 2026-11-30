@@ -158,3 +158,8 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 - Amarillo/lima solo como detalle: nunca fondo ni elemento grande.
 - Ideas que Lucía quiere grabar ella (vídeos humanos): «Dime que eres runner sin decirme que eres runner». No hacerlos en IA.
 - «Entiende tus zonas» tiene potencial de serie: proponer más de uno.
+
+## Planificador de Pacer Studio (30 nov)
+- Las piezas terminadas se suben al Planificador de Pacer Studio (pacer-studio.vercel.app, Supabase `content_items`, cuenta moncu_es = 17841404017220786) con copy, hashtags (columna aparte), hora y archivos (vídeo MP4, fotos en JPEG; carrusel 2-10). Archivos: se suben desde la propia app (input de archivos de la pieza).
+- NUNCA marcar «Publicar automáticamente» ni programar: `publicar_auto=false`, `estado_pub=null`. Programa Lucía.
+- Ritmo: 2 publicaciones al día + stories todos los días.
