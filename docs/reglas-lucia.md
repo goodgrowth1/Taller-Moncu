@@ -166,3 +166,6 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 
 ## Audio: NUNCA cortar palabras (30 nov, error repetido dos veces)
 - No recortar la voz por tramos detectados (se comía finales de palabra). Usar `tools/proc2.py`: solo acorta silencios largos (>0,22 s, umbral muy bajo) y comprueba que la energía de la voz se conserva al 100 %. Si la comprobación no da ~1,00, no se sube.
+
+## Carruseles ilustrados (1 dic)
+- Lucía: los carruseles solo de color plano + texto son «un muermo». Usar escenas ilustradas con el mono (assets/mono, assets/poses/ilustraciones), casitas, pájaros, sol/luna, objetos dibujados, como los reels del principio.
