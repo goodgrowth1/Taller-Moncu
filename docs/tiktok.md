@@ -65,6 +65,12 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
 - Cola TikTok: hoy 30 nov 13:30 Siempre el último y 18:00 Gemelos. Nada programado desde el 1 dic: huecos libres 30 nov 20:30 y todos los del 1 al 14 dic.
 
+## Revisión 1 dic 2026 (mañana)
+- Programado: «Rompe la barrera de los 5km» (IG 29 nov 11:04, 1538 views) para hoy 1 dic 13:30, título TikTok «¿Atascado en los 5 km?». Copia `tt_de_5_a_10_km.mp4` (ID `1ib9-QoKpUCXHJVJYH1pBpIWKHQjNT_Zi`), original `moncu_de_5_a_10_km.mp4` (ID `1QgULaIY0WMFiGFUIan2uSu1DBhN6cfuH`, no está enlazado en el sheet; coincide por contenido: de 5 a 10 km y cierre «GUÁRDALO y empieza esta semana»). Final comprobado: cara del mono y «GUÁRDALO», sin la palabra MONCU.
+- 30 nov 13:30 Siempre el último y 18:00 Gemelos: publicados en TikTok.
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
+- Cola TikTok: 1 dic 13:30 De 5 a 10 km. Huecos libres: 1 dic 20:30 y todos los del 2 al 14 dic.
+
 ## Pendientes
 - Black Friday «¿Cuántos Moncus necesitas…? Cero» (IG 24 nov, 733 views, y 25 nov, 430 views; vídeos en el Drive: `Reel 1 · Tragaperras Black Friday.mp4` ID `1yKphVCtXwV7u_T3i1kK9QwMz3EQKqz-v` y `Reel 2 · Ticket Black Friday.mp4` ID `1-9ZNckrGk12Xgl9oxg4AFWERbW0dwHu0`). Campaña con fecha (hasta el 29 nov) y los huecos de 13:30 y 20:30 están llenos hasta el 30. No programado: preguntar a Lucía si los quiere en TikTok (en otro horario antes del 29 o en lugar de algún borrador).
 - «Comenta garmin y participa!» (IG 24 nov, 173 views): sorteo, preguntar a Lucía.
