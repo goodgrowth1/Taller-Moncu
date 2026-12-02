@@ -71,6 +71,13 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
 - Cola TikTok: 1 dic 13:30 De 5 a 10 km. Huecos libres: 1 dic 20:30 y todos los del 2 al 14 dic.
 
+## Revisión 2 dic 2026 (mañana)
+- Programado: «Tienes más datos que un pro y no los usas» (IG 30 nov 17:05, 994 views) para hoy 2 dic 13:30. Copia `tt_mas_datos_que_un_pro.mp4` (ID `1dqkOJULmo9KF9I5w8ZjUzWkAgh6xCTwz`), original `moncu_mas_datos_que_un_pro.mp4` (ID `1kUKJ88YaSiWaI7lEUyTC-YAtX5H5VrcU`, no está en el sheet, encontrado por nombre). Final comprobado: cara del mono y «GUÁRDALO y abre tu reloj», sin la palabra MONCU.
+- 1 dic 13:30 De 5 a 10 km: publicado en TikTok.
+- En Instagram no hay más reels nuevos (el del 1 dic «Diciembre sin excusas» sigue en revisión en el sheet, no publicado).
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
+- Cola TikTok: 2 dic 13:30 Más datos que un pro. Huecos libres: 2 dic 20:30 y todos los del 3 al 14 dic.
+
 ## Pendientes
 - Black Friday «¿Cuántos Moncus necesitas…? Cero» (IG 24 nov, 733 views, y 25 nov, 430 views; vídeos en el Drive: `Reel 1 · Tragaperras Black Friday.mp4` ID `1yKphVCtXwV7u_T3i1kK9QwMz3EQKqz-v` y `Reel 2 · Ticket Black Friday.mp4` ID `1-9ZNckrGk12Xgl9oxg4AFWERbW0dwHu0`). Campaña con fecha (hasta el 29 nov) y los huecos de 13:30 y 20:30 están llenos hasta el 30. No programado: preguntar a Lucía si los quiere en TikTok (en otro horario antes del 29 o en lugar de algún borrador).
 - «Comenta garmin y participa!» (IG 24 nov, 173 views): sorteo, preguntar a Lucía.
