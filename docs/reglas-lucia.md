@@ -169,3 +169,7 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 
 ## Carruseles ilustrados (1 dic)
 - Lucía: los carruseles solo de color plano + texto son «un muermo». Usar escenas ilustradas con el mono (assets/mono, assets/poses/ilustraciones), casitas, pájaros, sol/luna, objetos dibujados, como los reels del principio.
+
+## Story interactiva con cada pieza (2 dic)
+- Cada vez que Lucía pida un reel, carrusel o post, entregar también una story interactiva que lo acompañe (encuesta, quiz, caja de preguntas o slider) con hueco libre para el sticker. Objetivo: comunidad.
+- Banco inicial: work/stories_s49 (14 stories: Adviento, Garmin, Navidad, frío, comunidad).
