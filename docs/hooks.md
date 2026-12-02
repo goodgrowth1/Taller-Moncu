@@ -138,3 +138,7 @@ Para agencias y equipos de marketing
 - 28 nov, reel «mañana salgo»: «Si alguna vez has dicho "lo ___ mañana", esto es para ti» (identificable)
 - 29 nov, guion «3 entrenos cortos para no parar en Navidad»: «No necesitas más tiempo: necesitas este truco» (problema-solución)
 - 29 nov, guion «Qué comer antes de correr por la mañana»: «Lo que como antes de cada entrenamiento (sin suplementos)» (fitness)
+- 2 dic, reel «4 runners en la cena de Navidad»: «Los 4 runners que vas a encontrar en ___» (identificable)
+- 2 dic, reel «ruta de luces»: «Este finde, sal a ___» (tendencia/plan)
+- 2 dic, guion «lluvia»: «Todo el mundo comete este error cuando ___» (problema-solución)
+- 2 dic, guion «run club»: «Cuando tú ___ e instantáneamente ___» (identificable)
