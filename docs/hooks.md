@@ -142,3 +142,4 @@ Para agencias y equipos de marketing
 - 2 dic, reel «ruta de luces»: «Este finde, sal a ___» (tendencia/plan)
 - 2 dic, guion «lluvia»: «Todo el mundo comete este error cuando ___» (problema-solución)
 - 2 dic, guion «run club»: «Cuando tú ___ e instantáneamente ___» (identificable)
+- 2 dic, reel «reto run clubs luces»: «Hagamos esto viral: ¿quién se apunta?» adaptado a «Run clubs, os retamos» (tendencias/retos)
