@@ -173,3 +173,8 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 ## Story interactiva con cada pieza (2 dic)
 - Cada vez que Lucía pida un reel, carrusel o post, entregar también una story interactiva que lo acompañe (encuesta, quiz, caja de preguntas o slider) con hueco libre para el sticker. Objetivo: comunidad.
 - Banco inicial: work/stories_s49 (14 stories: Adviento, Garmin, Navidad, frío, comunidad).
+
+## Guiones con frases completas (2 dic)
+- Escribe los guiones con frases naturales en castellano, como hablaría una persona: «Prueba a hacer un día muy suave y otro con cambios de ritmo».
+- Evita las enumeraciones de palabras sueltas («Rodajes suaves. Zapatillas. Constancia.»): suenan robóticas.
+- Mantén el ritmo rápido, pero si un reel necesita alargarse un poco para que se entienda mejor, se alarga.
