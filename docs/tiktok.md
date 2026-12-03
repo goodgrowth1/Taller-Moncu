@@ -78,7 +78,15 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
 - Cola TikTok: 2 dic 13:30 Más datos que un pro. Huecos libres: 2 dic 20:30 y todos los del 3 al 14 dic.
 
+## Revisión 3 dic 2026 (mañana)
+- Programado: «Todo el mundo va a empezar a correr en enero» (IG 1 dic 15:05, reto de diciembre, 495 views) para hoy 3 dic 13:30, título TikTok «Todos empiezan en enero». Copia `tt_diciembre_sin_excusas.mp4` (ID `1LxAIp_yk7T15tTQTrgN97ymcO1bFBVpk`), original `moncu_diciembre_sin_excusas.mp4` (ID `1vZQ0JYI6Cdjo5Vk3CjSGN-wbsJsLmcfS`, no está en el sheet; coincide por contenido: reto diciembre, 3 salidas por semana, 13 entrenos). Final comprobado: cara del mono y «GUÁRDALO y empieza hoy», sin la palabra MONCU.
+- 2 dic 13:30 Más datos que un pro: publicado en TikTok.
+- No programado: «Se acabó el Black Friday y las marcas vuelven a sus precios» (IG 1 dic 19:05, Cyber Monday, 280 views). Promo con fecha (Black Friday/Cyber Monday) y no se encuentra el vídeo en el Drive (solo la story `moncu_story_cyber_monday_sorteo_garmin.png`). Ver pendientes.
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
+- Cola TikTok: 3 dic 13:30 Todos empiezan en enero. Huecos libres: 3 dic 20:30 y todos los del 4 al 14 dic.
+
 ## Pendientes
+- Cyber Monday «Se acabó el Black Friday y las marcas vuelven a sus precios» (IG 1 dic, 280 views): promo con fecha y vídeo no encontrado en el Drive. Preguntar a Lucía si lo quiere en TikTok y dónde está el vídeo.
 - Black Friday «¿Cuántos Moncus necesitas…? Cero» (IG 24 nov, 733 views, y 25 nov, 430 views; vídeos en el Drive: `Reel 1 · Tragaperras Black Friday.mp4` ID `1yKphVCtXwV7u_T3i1kK9QwMz3EQKqz-v` y `Reel 2 · Ticket Black Friday.mp4` ID `1-9ZNckrGk12Xgl9oxg4AFWERbW0dwHu0`). Campaña con fecha (hasta el 29 nov) y los huecos de 13:30 y 20:30 están llenos hasta el 30. No programado: preguntar a Lucía si los quiere en TikTok (en otro horario antes del 29 o en lugar de algún borrador).
 - «Comenta garmin y participa!» (IG 24 nov, 173 views): sorteo, preguntar a Lucía.
 - Tres reels del 24 nov en Instagram que no están en el sheet ni en el Drive: «Comenta GARMIN y gana miles de premios» (1 view), «Comenta CORRER y gana miles de premios GRATIS!» (16 views) y «Comenta CORRER, la app que te premia por correr» (149 views). Hablan de premios, sorteos, «gratis» y «puntos». Preguntar a Lucía si se suben a TikTok y dónde está el vídeo.
