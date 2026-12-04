@@ -85,7 +85,14 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
 - Cola TikTok: 3 dic 13:30 Todos empiezan en enero. Huecos libres: 3 dic 20:30 y todos los del 4 al 14 dic.
 
+## Revisión 4 dic 2026 (mañana)
+- No programado: «Si el pie te cae por delante del cuerpo, frenas en cada paso» (IG 2 dic 15:35, técnica de carrera, 925 views). No está en el sheet y no se encuentra el vídeo en el Drive (buscado por pie, paso, zancada, cadencia, técnica y en las carpetas de vídeos `1t7_U1j1pmuBa_Hd3c3dzk-FEv5FS3d5Q` y `1RGnnx-t1A1VcSP2Tt8Zj7SGyvAz1n4Ba`). No es el de «Pisar de talón» (ese ya está en TikTok desde el 15 nov). Ver pendientes.
+- 3 dic 13:30 Todos empiezan en enero: publicado en TikTok.
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
+- Cola TikTok: vacía. Huecos libres: 4 dic 13:30 y 20:30 y todos los del 5 al 14 dic.
+
 ## Pendientes
+- Técnica «Si el pie te cae por delante del cuerpo, frenas en cada paso» (IG 2 dic, 925 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Cyber Monday «Se acabó el Black Friday y las marcas vuelven a sus precios» (IG 1 dic, 280 views): promo con fecha y vídeo no encontrado en el Drive. Preguntar a Lucía si lo quiere en TikTok y dónde está el vídeo.
 - Black Friday «¿Cuántos Moncus necesitas…? Cero» (IG 24 nov, 733 views, y 25 nov, 430 views; vídeos en el Drive: `Reel 1 · Tragaperras Black Friday.mp4` ID `1yKphVCtXwV7u_T3i1kK9QwMz3EQKqz-v` y `Reel 2 · Ticket Black Friday.mp4` ID `1-9ZNckrGk12Xgl9oxg4AFWERbW0dwHu0`). Campaña con fecha (hasta el 29 nov) y los huecos de 13:30 y 20:30 están llenos hasta el 30. No programado: preguntar a Lucía si los quiere en TikTok (en otro horario antes del 29 o en lugar de algún borrador).
 - «Comenta garmin y participa!» (IG 24 nov, 173 views): sorteo, preguntar a Lucía.
