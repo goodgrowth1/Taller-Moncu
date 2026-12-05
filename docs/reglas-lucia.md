@@ -178,3 +178,9 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 - Escribe los guiones con frases naturales en castellano, como hablaría una persona: «Prueba a hacer un día muy suave y otro con cambios de ritmo».
 - Evita las enumeraciones de palabras sueltas («Rodajes suaves. Zapatillas. Constancia.»): suenan robóticas.
 - Mantén el ritmo rápido, pero si un reel necesita alargarse un poco para que se entienda mejor, se alarga.
+
+## Imágenes de producto y elementos (5 dic)
+- Evita recortar imágenes de baja calidad o con fondo (se nota el cuadrado y queda cutre). Si falta un elemento limpio (PNG con fondo transparente, logo en buena calidad), pídeselo a Lucía antes de montar.
+- Los productos van con fondo transparente, sin recuadro ni marco.
+- En las stories del Adviento solo van: premio de hoy, plantilla y ganador (sin teaser de «premio sorpresa»).
+- Sin aro de halo más claro alrededor del círculo del premio.
