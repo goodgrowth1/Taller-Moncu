@@ -91,7 +91,17 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
 - Cola TikTok: vacía. Huecos libres: 4 dic 13:30 y 20:30 y todos los del 5 al 14 dic.
 
+## Revisión 5 dic 2026 (mañana)
+- No se ha programado nada: los tres reels de Instagram que faltan en TikTok no tienen vídeo en el Drive (ni en el sheet, que ya no lista los días 2 y 3 dic, ni por nombre: cinta, vergüenza, lento, técnica, pie, zancada; ni en las carpetas `1t7_U1j1pmuBa_Hd3c3dzk-FEv5FS3d5Q` y `1RGnnx-t1A1VcSP2Tt8Zj7SGyvAz1n4Ba`, donde no hay vídeos nuevos desde el 30 nov).
+  - Nuevo: «¿Correr en cinta cuenta? Sí, si lo haces así» (IG 3 dic 19:05, 533 views).
+  - Nuevo: «Nadie habla de esto: la vergüenza de correr lento por la calle» (IG 3 dic 16:05, 378 views).
+  - Sigue: técnica «Si el pie te cae por delante del cuerpo» (IG 2 dic, 948 views).
+- En TikTok no se ha publicado nada desde el 3 dic (Todos empiezan en enero).
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
+- Cola TikTok: vacía. Huecos libres: 5 dic 13:30 y 20:30 y todos los del 6 al 19 dic.
+
 ## Pendientes
+- Cinta «¿Correr en cinta cuenta?» (IG 3 dic, 533 views) y vergüenza «Nadie habla de esto: la vergüenza de correr lento» (IG 3 dic, 378 views): vídeos no encontrados en el Drive. Pedir a Lucía que los suba al Drive (o diga dónde están) para programarlos.
 - Técnica «Si el pie te cae por delante del cuerpo, frenas en cada paso» (IG 2 dic, 925 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Cyber Monday «Se acabó el Black Friday y las marcas vuelven a sus precios» (IG 1 dic, 280 views): promo con fecha y vídeo no encontrado en el Drive. Preguntar a Lucía si lo quiere en TikTok y dónde está el vídeo.
 - Black Friday «¿Cuántos Moncus necesitas…? Cero» (IG 24 nov, 733 views, y 25 nov, 430 views; vídeos en el Drive: `Reel 1 · Tragaperras Black Friday.mp4` ID `1yKphVCtXwV7u_T3i1kK9QwMz3EQKqz-v` y `Reel 2 · Ticket Black Friday.mp4` ID `1-9ZNckrGk12Xgl9oxg4AFWERbW0dwHu0`). Campaña con fecha (hasta el 29 nov) y los huecos de 13:30 y 20:30 están llenos hasta el 30. No programado: preguntar a Lucía si los quiere en TikTok (en otro horario antes del 29 o en lugar de algún borrador).
