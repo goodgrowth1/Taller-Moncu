@@ -184,3 +184,10 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 - Los productos van con fondo transparente, sin recuadro ni marco.
 - En las stories del Adviento solo van: premio de hoy, plantilla y ganador (sin teaser de «premio sorpresa»).
 - Sin aro de halo más claro alrededor del círculo del premio.
+
+## Calidad de los reels (6 dic)
+- Evita emoticonos en vídeos, stories y diseños: dibuja los elementos.
+- Evita el recurso de «icono dentro de un círculo» y las plantillas genéricas repetidas: cada reel con su escena propia, variada, con color y muchos elementos (como los primeros: casitas, pajaritos, ciudad, personajes).
+- Poco texto en pantalla: frases cortas y grandes.
+- Fondos con profundidad (capas, luces, degradados), no planos.
+- Mejor pocos vídeos y buenos: si son muchos, ir por tandas y avisar a Lucía.
