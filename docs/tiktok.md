@@ -100,7 +100,16 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
 - Cola TikTok: vacía. Huecos libres: 5 dic 13:30 y 20:30 y todos los del 6 al 19 dic.
 
+## Revisión 6 dic 2026 (mañana)
+- No se ha programado nada: los cuatro reels de Instagram que faltan en TikTok siguen sin vídeo en el Drive.
+  - Nuevo: «Zona 2, zona 4, umbral… ¿y eso qué es?» (IG 5 dic 20:55, 226 views). En el sheet está como «Entiende tus zonas sin ser experto» (sáb 5 dic, estado Idea, sin link). No hay vídeo con «zona» en el nombre ni vídeos nuevos en el Drive desde el 3 dic (solo imágenes del Calendario adviento).
+  - Siguen: cinta (IG 3 dic, 568 views), vergüenza de correr lento (IG 3 dic, 399 views) y técnica del pie (IG 2 dic, 962 views).
+- En TikTok no se ha publicado nada desde el 3 dic (Todos empiezan en enero).
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
+- Cola TikTok: vacía. Huecos libres: 6 dic 13:30 y 20:30 y todos los del 7 al 20 dic.
+
 ## Pendientes
+- Zonas «Zona 2, zona 4, umbral… ¿y eso qué es?» (IG 5 dic, 226 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Cinta «¿Correr en cinta cuenta?» (IG 3 dic, 533 views) y vergüenza «Nadie habla de esto: la vergüenza de correr lento» (IG 3 dic, 378 views): vídeos no encontrados en el Drive. Pedir a Lucía que los suba al Drive (o diga dónde están) para programarlos.
 - Técnica «Si el pie te cae por delante del cuerpo, frenas en cada paso» (IG 2 dic, 925 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Cyber Monday «Se acabó el Black Friday y las marcas vuelven a sus precios» (IG 1 dic, 280 views): promo con fecha y vídeo no encontrado en el Drive. Preguntar a Lucía si lo quiere en TikTok y dónde está el vídeo.
