@@ -191,3 +191,7 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 - Poco texto en pantalla: frases cortas y grandes.
 - Fondos con profundidad (capas, luces, degradados), no planos.
 - Mejor pocos vídeos y buenos: si son muchos, ir por tandas y avisar a Lucía.
+
+## Horas y formato de publicación automática (7 dic)
+- Reels de la semana del 9 al 13 de diciembre programados a las 16:00 y a las 21:00. En los últimos 90 días, los reels de la tarde-noche llegaron a más gente que los de las 13:30 (hay pocos datos por hora, así que hay que revisarlo cada mes).
+- Los carruseles se diseñan en 1080x1440, pero la API de Instagram solo publica imágenes entre 4:5 y 1,91:1. En Pacer se sube una copia recortada a 1080x1350 (se quitan 45 px arriba y abajo, que caen en el margen de seguridad). Si se publica a mano desde la app, se usa la versión 3:4.
