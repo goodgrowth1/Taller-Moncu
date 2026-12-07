@@ -195,3 +195,7 @@ Fracasos: «Gemelos cargados» y la tragaperras de Black Friday (consejos genér
 ## Horas y formato de publicación automática (7 dic)
 - Reels de la semana del 9 al 13 de diciembre programados a las 16:00 y a las 21:00. En los últimos 90 días, los reels de la tarde-noche llegaron a más gente que los de las 13:30 (hay pocos datos por hora, así que hay que revisarlo cada mes).
 - Los carruseles se diseñan en 1080x1440, pero la API de Instagram solo publica imágenes entre 4:5 y 1,91:1. En Pacer se sube una copia recortada a 1080x1350 (se quitan 45 px arriba y abajo, que caen en el margen de seguridad). Si se publica a mano desde la app, se usa la versión 3:4.
+
+## Carruseles (7 dic)
+- No poner contador de páginas («3/10») en las imágenes del carrusel.
+- En el adviento, el mono del día 9 (Faster Wear) es el diseño del 5 de diciembre con la braga dibujada (premio_d09.png). Evita los montajes del mono con la foto de la braga.
