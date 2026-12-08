@@ -116,7 +116,18 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
 - Cola TikTok: vacía. Huecos libres: 7 dic 13:30 y 20:30 y todos los del 8 al 21 dic.
 
+## Revisión 8 dic 2026 (mañana)
+- No se ha programado nada: los siete reels de Instagram que faltan en TikTok no tienen vídeo en el Drive (no hay vídeos nuevos desde el 3 dic; buscado por lluvia, llueve, run club, luces, navidad, reto, zona, cinta, cuentan, vergüenza, pie, y en las carpetas `1t7_U1j1pmuBa_Hd3c3dzk-FEv5FS3d5Q` y `1RGnnx-t1A1VcSP2Tt8Zj7SGyvAz1n4Ba`). El sheet no lista los reels del 7 dic (lista otros temas).
+  - Nuevo: «¿Llueve? Sales igual, pero así» (IG 7 dic 12:35, 1794 views). Solo están los vídeos antiguos `moncu_mono_lluvia.mp4` y `moncu_mono_lluvia_v2.mp4` (oct-nov, otro reel, el de «Día de lluvia», ya en TikTok).
+  - Nuevo: «Run clubs, os retamos» (IG 7 dic 19:05, ruta navideña por calles con luces, 404 views).
+  - Siguen: 5 km cuentan (IG 6 dic, 278 views), zonas (IG 5 dic, 282 views), cinta (IG 3 dic, 598 views), vergüenza de correr lento (IG 3 dic, 417 views) y técnica del pie (IG 2 dic, 975 views).
+- En TikTok no se ha publicado nada desde el 3 dic (Todos empiezan en enero).
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
+- Cola TikTok: vacía. Huecos libres: 8 dic 13:30 y 20:30 y todos los del 9 al 22 dic.
+
 ## Pendientes
+- Lluvia «¿Llueve? Sales igual, pero así» (IG 7 dic, 1794 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
+- Run clubs «Run clubs, os retamos» (IG 7 dic, 404 views): vídeo no encontrado en el Drive. Reto navideño, sin fecha fija; pedir a Lucía el vídeo.
 - 5 km «5 km también cuentan!!» (IG 6 dic, 255 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Zonas «Zona 2, zona 4, umbral… ¿y eso qué es?» (IG 5 dic, 226 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Cinta «¿Correr en cinta cuenta?» (IG 3 dic, 533 views) y vergüenza «Nadie habla de esto: la vergüenza de correr lento» (IG 3 dic, 378 views): vídeos no encontrados en el Drive. Pedir a Lucía que los suba al Drive (o diga dónde están) para programarlos.
