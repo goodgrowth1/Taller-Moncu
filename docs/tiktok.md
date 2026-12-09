@@ -125,6 +125,13 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
 - Cola TikTok: vacía. Huecos libres: 8 dic 13:30 y 20:30 y todos los del 9 al 22 dic.
 
+## Revisión 9 dic 2026 (mañana)
+- En Instagram no hay reels nuevos desde el 7 dic. No se ha programado nada: los siete reels que faltan en TikTok siguen sin vídeo en el Drive (lluvia 1794 views, técnica del pie 975, cinta 598, vergüenza 417, run clubs 404, zonas 282, 5 km 278). El sheet ya solo lista la semana del 8 al 13 dic, todo en estado Idea y sin links.
+- Único vídeo nuevo en el Drive: `reel-presentacion-final.mp4` (8 dic, ID `10e9bKFYFnD9UaOYDMhQRqLqTYU4e5fUx`). No corresponde a ningún reel publicado en Instagram, así que no se toca hasta que salga en Instagram.
+- En TikTok no se ha publicado nada desde el 3 dic (Todos empiezan en enero).
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
+- Cola TikTok: vacía. Huecos libres: 9 dic 13:30 y 20:30 y todos los del 10 al 23 dic.
+
 ## Pendientes
 - Lluvia «¿Llueve? Sales igual, pero así» (IG 7 dic, 1794 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Run clubs «Run clubs, os retamos» (IG 7 dic, 404 views): vídeo no encontrado en el Drive. Reto navideño, sin fecha fija; pedir a Lucía el vídeo.
