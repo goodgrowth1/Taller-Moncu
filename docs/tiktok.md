@@ -143,7 +143,16 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
 - Cola TikTok: vacía. Huecos libres: 10 dic 13:30 y 20:30 y todos los del 11 al 24 dic.
 
+## Revisión 11 dic 2026 (mañana)
+- No se ha programado nada: los doce reels de Instagram que faltan en TikTok no tienen vídeo en el Drive (no hay vídeos nuevos desde el 8 dic, solo `reel-presentacion-final.mp4`, que no está en Instagram; buscado también por viento, regla, contra, series, 55, navidad, cuentan). El sheet solo lista la semana del 10 al 13 dic, todo en Idea y sin links.
+  - Nuevo: «La regla que nadie te cuenta para correr con viento» (IG 10 dic 15:05, 1469 views).
+  - Siguen: lluvia (1880 views), farolas (1613), 10K en 55 (1483), técnica del pie (989), cinta (623), run clubs os retamos (582), vergüenza (421), cena de Navidad (362), zonas (313), 5 km (299), run club solo (263).
+- En TikTok no se ha publicado nada desde el 3 dic (Todos empiezan en enero).
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
+- Cola TikTok: vacía. Huecos libres: 11 dic 13:30 y 20:30 y todos los del 12 al 25 dic.
+
 ## Pendientes
+- Viento «La regla que nadie te cuenta para correr con viento» (IG 10 dic, 1469 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Farolas «El entreno de series más barato del mundo» (IG 9 dic, 1586 views), 10K «¿Quieres bajar de 55 minutos en tu 10K?» (IG 9 dic, 1441 views), cena de Navidad «Los 4 runners que vas a ver» (IG 8 dic, 343 views) y run club «Cuando te apuntas a un run club» (IG 8 dic, 258 views): vídeos no encontrados en el Drive. Pedir a Lucía que los suba al Drive (o diga dónde están) para programarlos.
 - Lluvia «¿Llueve? Sales igual, pero así» (IG 7 dic, 1794 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Run clubs «Run clubs, os retamos» (IG 7 dic, 404 views): vídeo no encontrado en el Drive. Reto navideño, sin fecha fija; pedir a Lucía el vídeo.
