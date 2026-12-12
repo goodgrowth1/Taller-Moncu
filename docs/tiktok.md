@@ -151,7 +151,15 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
 - Cola TikTok: vacía. Huecos libres: 11 dic 13:30 y 20:30 y todos los del 12 al 25 dic.
 
+## Revisión 12 dic 2026 (mañana)
+- **Instagram está desconectado en Metricool.** La marca `8302615` solo tiene TikTok conectado (getBrandSettings) y las métricas de reels de Instagram vuelven vacías, así que hoy no se puede saber qué reels nuevos hay ni sacar sus copies. No se ha programado nada. Lucía tiene que reconectar Instagram en https://app.metricool.com/brands/connections?blogId=8302615.
+- Drive: sin vídeos nuevos de Moncu desde el 8 dic (solo `reel-presentacion-final.mp4`, que no está en Instagram, y `gta 1 .mp4` del 11 dic, de otra cuenta y ajeno a Moncu). Los doce pendientes de abajo siguen sin vídeo.
+- En TikTok no se ha publicado nada desde el 3 dic (Todos empiezan en enero).
+- Borradores sin tocar: Rodilla 26 nov 13:30, Sales a tope 27 nov 20:30, Fuerza 28 nov 13:30 y Lado 29 nov 20:30 (fechas pasadas, no se publicaron).
+- Cola TikTok: vacía. Huecos libres: 12 dic 13:30 y 20:30 y todos los del 13 al 26 dic.
+
 ## Pendientes
+- Reconectar Instagram en Metricool (desconectado el 12 dic o antes). Sin eso la revisión diaria no ve los reels nuevos.
 - Viento «La regla que nadie te cuenta para correr con viento» (IG 10 dic, 1469 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Farolas «El entreno de series más barato del mundo» (IG 9 dic, 1586 views), 10K «¿Quieres bajar de 55 minutos en tu 10K?» (IG 9 dic, 1441 views), cena de Navidad «Los 4 runners que vas a ver» (IG 8 dic, 343 views) y run club «Cuando te apuntas a un run club» (IG 8 dic, 258 views): vídeos no encontrados en el Drive. Pedir a Lucía que los suba al Drive (o diga dónde están) para programarlos.
 - Lluvia «¿Llueve? Sales igual, pero así» (IG 7 dic, 1794 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
