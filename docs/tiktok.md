@@ -165,8 +165,15 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - getScheduledPosts del 13 al 27 dic: vacío (ni programados ni borradores en ese rango).
 - Cola TikTok: vacía. Huecos libres: 13 dic 13:30 y 20:30 y todos los del 14 al 27 dic.
 
+## Revisión 14 dic 2026 (mañana)
+- **Instagram sigue desconectado en Metricool** (tercer día: getBrandSettings solo muestra TikTok y las métricas de reels de Instagram vuelven vacías). Sin reels ni copies de Instagram no se puede programar nada. No se ha programado nada.
+- Drive: sin vídeos nuevos desde el 11 dic (solo `gta 1 .mp4`, ajeno a Moncu). Los doce pendientes de abajo siguen sin vídeo.
+- En TikTok no se ha publicado nada desde el 3 dic (Todos empiezan en enero).
+- getScheduledPosts del 14 al 28 dic: vacío (ni programados ni borradores en ese rango).
+- Cola TikTok: vacía. Huecos libres: 14 dic 13:30 y 20:30 y todos los del 15 al 28 dic.
+
 ## Pendientes
-- Reconectar Instagram en Metricool (desconectado el 12 dic o antes, sigue así el 13 dic). Sin eso la revisión diaria no ve los reels nuevos.
+- Reconectar Instagram en Metricool (desconectado el 12 dic o antes, sigue así el 14 dic). Sin eso la revisión diaria no ve los reels nuevos.
 - Viento «La regla que nadie te cuenta para correr con viento» (IG 10 dic, 1469 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Farolas «El entreno de series más barato del mundo» (IG 9 dic, 1586 views), 10K «¿Quieres bajar de 55 minutos en tu 10K?» (IG 9 dic, 1441 views), cena de Navidad «Los 4 runners que vas a ver» (IG 8 dic, 343 views) y run club «Cuando te apuntas a un run club» (IG 8 dic, 258 views): vídeos no encontrados en el Drive. Pedir a Lucía que los suba al Drive (o diga dónde están) para programarlos.
 - Lluvia «¿Llueve? Sales igual, pero así» (IG 7 dic, 1794 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
