@@ -224,10 +224,23 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - add_repo no estaba disponible; el repo ya venía clonado con acceso de push.
 - Sin aviso a Lucía: no hay nada nuevo respecto a ayer.
 
+## Revisión 21 dic 2026 (mañana)
+- **Instagram sigue desconectado en Metricool** (décimo día: getBrandSettings solo muestra TikTok y las métricas de reels de Instagram vuelven vacías).
+- Novedad en el Drive: Lucía subió el 20 dic a la carpeta Contenido (`1tQKRctPJRFngknZ95UppmK4PFLdLsTSl`) dos vídeos que parecen los pendientes de farolas y viento:
+  - `no_te_falta_una_pista_farolas.mp4` (ID `1bA_10faBdf79tbUIDTqOirJfK7QI6Ag8`, 17 s, 3,2 MB): «¿No tienes pista? Usa las farolas», cierre «MÁNDASELO a quien dice que no tiene dónde hacer series».
+  - `el_error_con_el_viento.mp4` (ID `1ikzuajDdYURAomtfXBqncVYVUg0bm6hK`, 16 s, 3,6 MB): «El error con el viento», cierre «GUÁRDALO para el próximo día de viento».
+  - Final comprobado con ffmpeg: ninguno lleva la palabra MONCU, pero tampoco acaban con la cara del mono (logo_cara); el último fotograma es el mono de cuerpo entero corriendo con el texto de cierre.
+  - **No programados**: no cumplen la regla del logo_cara al final y, sin Instagram conectado y con el sheet Semanas vacío, no hay copy de Instagram para el texto. Preguntado a Lucía.
+- En TikTok no se ha publicado nada desde el 3 dic (Todos empiezan en enero).
+- getScheduledPosts del 21 dic al 4 ene: vacío (ni programados ni borradores en ese rango).
+- Cola TikTok: vacía. Huecos libres: 21 dic 13:30 y 20:30 y todos los del 22 dic al 4 ene.
+- add_repo no estaba disponible; el repo ya venía clonado con acceso de push.
+
 ## Pendientes
-- Reconectar Instagram en Metricool (desconectado el 12 dic o antes, sigue así el 20 dic). Sin eso la revisión diaria no ve los reels nuevos.
-- Viento «La regla que nadie te cuenta para correr con viento» (IG 10 dic, 1469 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
-- Farolas «El entreno de series más barato del mundo» (IG 9 dic, 1586 views), 10K «¿Quieres bajar de 55 minutos en tu 10K?» (IG 9 dic, 1441 views), cena de Navidad «Los 4 runners que vas a ver» (IG 8 dic, 343 views) y run club «Cuando te apuntas a un run club» (IG 8 dic, 258 views): vídeos no encontrados en el Drive. Pedir a Lucía que los suba al Drive (o diga dónde están) para programarlos.
+- Reconectar Instagram en Metricool (desconectado el 12 dic o antes, sigue así el 21 dic). Sin eso la revisión diaria no ve los reels nuevos.
+- Farolas y viento: vídeos ya en el Drive (ver revisión 21 dic), pero acaban con el mono corriendo, no con la cara del mono, y falta el copy de Instagram. Lucía tiene que decir si valen así (o pasar versión con logo_cara) y darnos el copy o reconectar Instagram.
+- Viento «La regla que nadie te cuenta para correr con viento» (IG 10 dic, 1469 views): ver línea anterior.
+- Farolas «El entreno de series más barato del mundo» (IG 9 dic, 1586 views): ver línea anterior. 10K «¿Quieres bajar de 55 minutos en tu 10K?» (IG 9 dic, 1441 views), cena de Navidad «Los 4 runners que vas a ver» (IG 8 dic, 343 views) y run club «Cuando te apuntas a un run club» (IG 8 dic, 258 views): vídeos no encontrados en el Drive. Pedir a Lucía que los suba al Drive (o diga dónde están) para programarlos.
 - Lluvia «¿Llueve? Sales igual, pero así» (IG 7 dic, 1794 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
 - Run clubs «Run clubs, os retamos» (IG 7 dic, 404 views): vídeo no encontrado en el Drive. Reto navideño, sin fecha fija; pedir a Lucía el vídeo.
 - 5 km «5 km también cuentan!!» (IG 6 dic, 255 views): vídeo no encontrado en el Drive. Pedir a Lucía que lo suba al Drive (o diga dónde está) para programarlo.
