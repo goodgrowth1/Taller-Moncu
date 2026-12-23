@@ -245,8 +245,17 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - add_repo no estaba disponible; el repo ya venía clonado con acceso de push.
 - Sin aviso a Lucía: no hay nada nuevo respecto a ayer (la pregunta de farolas y viento ya se le hizo el 21 dic).
 
+## Revisión 23 dic 2026 (mañana)
+- **Instagram sigue desconectado en Metricool** (duodécimo día: getBrandSettings solo muestra TikTok y las métricas de reels de Instagram vuelven vacías). No se ha programado nada.
+- Drive: sin vídeos nuevos desde el 20 dic. Farolas y viento siguen igual (sin logo_cara al final y sin copy de Instagram), a la espera de la respuesta de Lucía. El sheet Semanas sigue vacío.
+- En TikTok no se ha publicado nada desde el 3 dic (Todos empiezan en enero).
+- getScheduledPosts del 23 dic al 6 ene: vacío (ni programados ni borradores en ese rango).
+- Cola TikTok: vacía. Huecos libres: 23 dic 13:30 y 20:30 y todos los del 24 dic al 6 ene.
+- add_repo no estaba disponible; el repo ya venía clonado con acceso de push.
+- Sin aviso a Lucía: no hay nada nuevo respecto a ayer.
+
 ## Pendientes
-- Reconectar Instagram en Metricool (desconectado el 12 dic o antes, sigue así el 22 dic). Sin eso la revisión diaria no ve los reels nuevos.
+- Reconectar Instagram en Metricool (desconectado el 12 dic o antes, sigue así el 23 dic). Sin eso la revisión diaria no ve los reels nuevos.
 - Farolas y viento: vídeos ya en el Drive (ver revisión 21 dic), pero acaban con el mono corriendo, no con la cara del mono, y falta el copy de Instagram. Lucía tiene que decir si valen así (o pasar versión con logo_cara) y darnos el copy o reconectar Instagram.
 - Viento «La regla que nadie te cuenta para correr con viento» (IG 10 dic, 1469 views): ver línea anterior.
 - Farolas «El entreno de series más barato del mundo» (IG 9 dic, 1586 views): ver línea anterior. 10K «¿Quieres bajar de 55 minutos en tu 10K?» (IG 9 dic, 1441 views), cena de Navidad «Los 4 runners que vas a ver» (IG 8 dic, 343 views) y run club «Cuando te apuntas a un run club» (IG 8 dic, 258 views): vídeos no encontrados en el Drive. Pedir a Lucía que los suba al Drive (o diga dónde están) para programarlos.
