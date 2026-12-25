@@ -43,6 +43,7 @@ Playwright y Chromium ya vienen instalados (`require('playwright')` funciona; no
    - OJO (22 dic): sigue igual (Semanas vacía, mismas 8 pestañas, ningún audio nuevo en Drive). La tarea programada pide «pestaña Calendario», pero el RUNBOOK manda: sin OK de Lucía no se trabaja desde Calendario.
    - OJO (23 dic): sigue igual (Semanas vacía, mismas 8 pestañas, ningún audio nuevo en Drive). Tampoco hay herramienta `add_repo` en la tarea; el repo ya está clonado y basta `git pull`.
    - OJO (24 dic): sigue igual (Semanas vacía, mismas 8 pestañas, ningún audio nuevo en Drive). Cuarta noche seguida sin nada que montar: el resumen se queda en la pregunta de dónde va la planificación.
+   - OJO (25 dic): sigue igual (Semanas vacía, mismas 8 pestañas, ningún audio nuevo en Drive). En origin ha aparecido la rama `claude/pensive-shannon-ohbrhl` («La Mecha», sin historia común con main): es de otro proyecto, no se mezcla ni se trabaja desde ella.
    - OJO (23 nov): el doc solo se puede ampliar si la sesión tiene el conector de **Google Docs** (editor). Con solo Google Drive no se puede añadir texto a un doc existente, y no hay que crear otro doc ni duplicarlo. En ese caso: manda los guiones nuevos dentro del resumen a Lucía para que los pegue, deja el Estado como estaba y dilo en "Te necesito".
 2. **Con voz** (hay mp3 en *Voces Claude*, ID `1CfrNVFJz6tKYrx1u1qaQ6DVjP6cUcipS`, cuyo nombre coincide aproximadamente con el Título):
    - Descárgalo (`download_file_content`; si llega en base64, decodifícalo a `voz.mp3`).
