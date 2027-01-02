@@ -335,8 +335,18 @@ YouTube Shorts: la cuenta aún no está activa. Cuando lo esté, subir allí los
 - add_repo no estaba disponible; el repo ya venía clonado con acceso de push.
 - Sin aviso a Lucía: no hay nada nuevo respecto a ayer.
 
+## Revisión 2 ene 2027 (mañana)
+- **Instagram sigue desconectado en Metricool** (vigesimosegundo día: getBrandSettings solo muestra TikTok y las métricas de reels de Instagram vuelven vacías). No se ha programado nada.
+- Drive: nueva carpeta «Campaña parte social Moncu (enero 2027)» (ID `1Y1JQn6H2kuhj968GylofHdjXMR0gaFnj`, dentro de `1t7_U1j1pmuBa_Hd3c3dzk-FEv5FS3d5Q`), creada el 1 ene con seis vídeos: `01_teaser_social.mp4`, `02_lanzamiento_social.mp4`, `03_campana_no_se_puede_mentir.mp4`, `04_campana_amigo_que_miente.mp4`, `05_campana_crush_run_club.mp4` y `06_campana_reto_semanal.mp4`. Sin Instagram conectado no se puede saber si ya salieron como reels ni sacar su copy, y es una campaña de lanzamiento: no se tocan hasta que se vean publicados en Instagram (y, si llevan fecha, preguntar a Lucía antes).
+- Otros vídeos nuevos del 1 ene (`metricool-hook-1` y `Reel 350 ideas (con Lucía)`, varias versiones) están en la carpeta de la cuenta personal de Lucía (`1towUqXsMYFkASlbOot2UYBjW0mWQ5D1o`): no son de Moncu, no se tocan. Farolas y viento siguen a la espera de la respuesta de Lucía.
+- En TikTok no se ha publicado nada desde el 3 dic (Todos empiezan en enero).
+- getScheduledPosts del 2 al 16 ene: vacío (ni programados ni borradores en ese rango).
+- Cola TikTok: vacía. Huecos libres: 2 ene 13:30 y 20:30 y todos los del 3 al 16 ene.
+- add_repo no estaba disponible; el repo ya venía clonado con acceso de push.
+- Sin aviso a Lucía: no hay nada programado ni ningún fallo nuevo; la campaña de enero no se puede cruzar con Instagram mientras siga desconectado.
+
 ## Pendientes
-- Reconectar Instagram en Metricool (desconectado el 12 dic o antes, sigue así el 1 ene). Sin eso la revisión diaria no ve los reels nuevos.
+- Reconectar Instagram en Metricool (desconectado el 12 dic o antes, sigue así el 2 ene). Cuando vuelva, cruzar los vídeos de la campaña de enero (carpeta `1Y1JQn6H2kuhj968GylofHdjXMR0gaFnj`) con los reels publicados. Sin eso la revisión diaria no ve los reels nuevos.
 - Farolas y viento: vídeos ya en el Drive (ver revisión 21 dic), pero acaban con el mono corriendo, no con la cara del mono, y falta el copy de Instagram. Lucía tiene que decir si valen así (o pasar versión con logo_cara) y darnos el copy o reconectar Instagram.
 - Viento «La regla que nadie te cuenta para correr con viento» (IG 10 dic, 1469 views): ver línea anterior.
 - Farolas «El entreno de series más barato del mundo» (IG 9 dic, 1586 views): ver línea anterior. 10K «¿Quieres bajar de 55 minutos en tu 10K?» (IG 9 dic, 1441 views), cena de Navidad «Los 4 runners que vas a ver» (IG 8 dic, 343 views) y run club «Cuando te apuntas a un run club» (IG 8 dic, 258 views): vídeos no encontrados en el Drive. Pedir a Lucía que los suba al Drive (o diga dónde están) para programarlos.
